@@ -1,19 +1,11 @@
-# Heading 1
+# Microsoft Word - Get Add-ins - A Quick guide 
+## What are Add-ins ?
+A supplemental program that extends the capabilities of Microsoft Word by adding custom commands and specialized features .
 
-text _ sample
+## How to set up add-ins?
 
-## Heading 2
-### Heading 3
-| col1 | col2| col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
+1. Click **insert** in the tools tab
 
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+2. Click **Get Add-ins**
 
-[mebilalexander9@gmail.com](mailto:mebilalexander9@gmail.com)
 
-![image] 
