@@ -8,4 +8,6 @@ A supplemental program that extends the capabilities of Microsoft Word by adding
 
 2. Click **Get Add-ins**
 
+![image] (
+
 
